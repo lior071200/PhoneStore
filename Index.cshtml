@@ -1,0 +1,28 @@
+﻿    @model List<PhoneStore.Models.Phone>
+    <td><img src="@phone.ImageUrl" alt="@phone.Name" style="width:100px;height:100px;" /></td>
+    @{
+        ViewBag.Title = "Home Page";
+    }
+
+    <h2>@ViewBag.Title.</h2>
+    <h3>This is the home page.</h3>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var phone in Model)
+            {
+                <tr>
+                    <td>@phone.Name</td>
+                    <td>@phone.Price</td>
+                    <td>@phone.Description</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
